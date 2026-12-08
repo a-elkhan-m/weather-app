@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Weather App</title>
+    <!-- Иконка для вкладки браузера (Favicon) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛅</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Главный поиск и текущая погода -->
+        <div class="main-card">
+            <h1>⛅ Pro Weather</h1>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Enter city name (e.g., London)...">
+                <button id="search-btn">Search</button>
+            </div>
+
+            <div id="weather-result" class="weather-info hidden">
+                <div class="city-title-wrapper">
+                    <img id="country-flag" class="flag-icon" src="" alt="Flag" style="display:none;">
+                    <h2 id="city-name">City Name</h2>
+                    <!-- Кнопка добавления в избранное -->
+                    <button id="fav-btn" class="star-btn" title="Add to Favorites">☆</button>
+                </div>
+
+                <div class="main-temp">
+                    <img id="weather-icon" src="" alt="icon">
+                    <span id="temperature">0°C</span>
+                </div>
+                <p id="description" class="desc">Description</p>
+                
+                <!-- Блок с умными советами -->
+                <div class="recommendation-box">
+                    <h3>💡 Smart Advice</h3>
+                    <div class="advice-item">
+                        <span class="check-icon">☑️</span>
+                        <span id="clothing-advice">Loading advice...</span>
+                    </div>
+                    <div class="advice-item">
+                        <span class="check-icon">☑️</span>
+                        <span id="umbrella-advice">Loading advice...</span>
+                    </div>
+                </div>
+
+                <div class="details">
+                    <p>💧 Humidity: <span id="humidity">0%</span></p>
+                    <p>💨 Wind: <span id="wind">0 m/s</span></p>
+                </div>
+                <p id="error-message" class="error"></p>
+            </div>
+        </div>
+
+        <!-- Раздел Избранное -->
+        <div class="favorites-section hidden" id="favorites-section">
+            <h2>⭐ Favorite Cities</h2>
+            <div class="cities-grid" id="favorites-grid"></div>
+        </div>
+
+        <!-- Сетка главных городов мира -->
+        <div class="major-cities-section">
+            <h2>🌍 Major World Cities</h2>
+            <div class="cities-grid" id="cities-grid">
+                <p id="cities-loading">Loading global weather...</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

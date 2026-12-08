@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Изменено для скролла */
+    padding: 40px 20px;
+    color: #fff;
+}
+
+.app-wrapper {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Главная карточка */
+.main-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 { margin-bottom: 20px; font-size: 28px; }
+
+.search-box { display: flex; gap: 10px; margin-bottom: 20px; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+button {
+    padding: 15px 25px;
+    background: #ff7e5f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover { background: #feb47b; transform: translateY(-2px); }
+
+.hidden { display: none; }
+
+/* Заголовок города с флагом и звездой */
+.city-title-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.flag-icon {
+    width: 30px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.star-btn {
+    background: transparent;
+    font-size: 28px;
+    padding: 0 10px;
+    color: #ffd700;
+    transition: 0.2s;
+}
+.star-btn:hover { background: transparent; transform: scale(1.2); color: #ffeb3b; }
+
+.main-temp { display: flex; justify-content: center; align-items: center; gap: 10px; margin: 10px 0;}
+#weather-icon { width: 80px; height: 80px; }
+#temperature { font-size: 48px; font-weight: bold; }
+.desc { text-transform: capitalize; font-size: 18px; color: #ddd; margin-bottom: 20px;}
+
+/* Блок советов */
+.recommendation-box {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin: 20px auto;
+    text-align: left;
+    max-width: 400px;
+}
+.recommendation-box h3 { font-size: 16px; margin-bottom: 10px; color: #ffd700; }
+.advice-item { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 15px;}
+.check-icon { color: #4ade80; font-size: 18px; }
+
+.details { display: flex; justify-content: center; gap: 30px; margin-top: 15px; font-size: 16px; color: #ddd;}
+.error { color: #ff6b6b; margin-top: 15px; font-weight: bold;}
+
+/* Секции (Избранное и Главные города) */
+.favorites-section, .major-cities-section { text-align: center; }
+.favorites-section h2, .major-cities-section h2 { font-size: 22px; margin-bottom: 15px; text-shadow: 0 2px 4px rgba(0,0,0,0.3);}
+
+.cities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.city-card {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+    position: relative;
+}
+.city-card:hover { transform: translateY(-5px); background: rgba(255, 255, 255, 0.25); }
+.city-card h4 { font-size: 16px; margin-bottom: 5px; display: flex; align-items: center; justify-content: center; gap: 5px;}
+.city-card img.weather-icon-small { width: 50px; height: 50px; }
+.city-card .city-temp { font-size: 20px; font-weight: bold; }
+
+/* Кнопка удаления из избранного на карточке */
+.remove-fav-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: transparent;
+    color: #ff6b6b;
+    font-size: 16px;
+    padding: 0;
+    border: none;
+}
+.remove-fav-btn:hover { background: transparent; color: #ff0000; transform: scale(1.2); }
