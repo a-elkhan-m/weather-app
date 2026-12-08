@@ -1,8 +1,8 @@
-# ⛅ Pro Weather
+#  Pro Weather
 
 A simple weather website: search any city, see the current weather and get advice on what to wear.
 
-## 🔗 Links
+##  Links
 
 - 🌐 **Live site:** https://a-elkhan-m.github.io/weather-app/
 - 💻 **Code:** https://github.com/a-elkhan-m/weather-app
@@ -10,7 +10,7 @@ A simple weather website: search any city, see the current weather and get advic
 - ☁️ **Weather API:** https://openweathermap.org/api
 - 🏳️ **Flags:** https://flagcdn.com
 
-## ✨ Features
+##  Features
 
 - City search
 - Temperature, humidity, wind and weather icon
@@ -18,11 +18,11 @@ A simple weather website: search any city, see the current weather and get advic
 - Favorite cities (saved in the browser)
 - Weather in major world cities
 
-## 🛠 Built With
+##  Built With
 
 HTML, CSS, JavaScript, OpenWeatherMap API, GitHub Pages
 
-## 🚀 Run Locally
+##  Run Locally
 
 1. Clone the project:
    ```bash
@@ -35,6 +35,6 @@ HTML, CSS, JavaScript, OpenWeatherMap API, GitHub Pages
    ```
 4. Open `index.html` in your browser.
 
-## 👤 Author
+##  Author
 
 Arapbaev Elkhan, group SCA-125C, Ala-Too International College
